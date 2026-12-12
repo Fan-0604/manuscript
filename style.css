@@ -2,39 +2,71 @@
 	/* color */
 	--light-color:rgb(255, 251, 243);
 	--text-color:#171717;
+	--display-color:rgb(24, 113, 255);
 
 	/* space */
 	--inline: 2rem;
-	--block: 1rem;
+	--block: 1.2rem;
 
 	/* size */
 	--h1-size: 4.2rem;
 	--h2-size: calc(var(--h1-size)/2.4);
-	--h3-size: calc(var(--h1-size)/3);
+	--h3-size: calc(var(--h1-size)/2.6);
 	--text-size: calc(var(--h1-size)/3.5);
+
+	/* font */
+	--display-font: 'Space Grotesk', sans-serif;
+	--text-font: 'DM Sans', sans-serif;
 }
 
 body{
 	background-color: var(--light-color);
-	margin-inline: var(--inline);
 
 	h3{
 		font-size: var(--h3-size);
+		font-family: var(--display-font);
+		font-weight: 600;
 	}
 }
 
 header{
+	background-color: var(--display-color);
+
 	h1{
 		font-size: var(--h1-size);
+		font-family: var(--display-font);
+		font-weight: bold;
+		text-transform: uppercase;
+		padding: var(--block);
+
+		.shape{
+			color: var(--light-color);
+		}
 	}
 
 	h2{
 		font-size: var(--h2-size);
+		font-family: var(--display-font);
 	}
 }
 
 main{
+	margin-inline: var(--inline);
+
 	p{
+		font-family: var(--text-font);
+		font-size: var(--text-size);
+		margin-block-end: var(--block);
+		line-height: 2rem;
+		color: var(--text-color);
+	}
+}
+
+footer{
+	background-color: var(--display-color);
+	
+	p{
+		font-family: var(--text-font);
 		font-size: var(--text-size);
 		margin-block-end: var(--block);
 		line-height: 2rem;
