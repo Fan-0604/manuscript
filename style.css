@@ -159,7 +159,6 @@ main{
 	}
 
 	.pirelli{
-		grid-column: 2;
 		width: fit-content;
 		margin-inline: auto;
 		margin-block: calc(var(--block)*7);
@@ -187,6 +186,18 @@ main{
 			border-left: none;
 			border-top-right-radius: 10em;
  			border-bottom-right-radius: 10em;
+		}
+	}
+
+	.chinese{
+		font-family: 'Noto Serif SC', serif;
+		font-size: clamp(1.3rem, 10vw, 4rem);
+		margin-inline: auto;
+		margin-block: calc(var(--block)*7);
+		text-align: center;
+
+		span{
+			border-block-end: 0.3rem solid var(--accent-color);
 		}
 	}
 
@@ -230,7 +241,7 @@ footer{
 		text-transform: uppercase;
 		margin-block-end: var(--block);
 		margin-block-start: calc(var(--block)*6);
-		border-block-end: 0.3rem solid var(--accent-color);
+		border-block-end: 0.4rem solid var(--accent-color);
 		padding-block-end: var(--block);
 
 		.special{
@@ -281,7 +292,7 @@ footer{
 				top: 0.5rem;
 			}
 
-			p,.display,blockquote{
+			p,.display,blockquote,.pirelli,.chinese{
 				grid-column: 2;
 			}
 
