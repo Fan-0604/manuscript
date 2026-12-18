@@ -4,7 +4,6 @@
 	--text-color: #171717;
 	--accent-color:#007cf9;
 	--hover-color: #ff9422;
-	--on-accent-color: #f5f0e6;
 
 	/* text decoration */
 	--linkword-text-decoration: underline;
@@ -22,8 +21,6 @@
 	--h2-size: calc(var(--text-size)*1.4);
 	--h3-size: calc(var(--text-size)*1.2);
 }
-
-/* Base */
 
 body {
 	background-color: var(--light-color);
@@ -107,6 +104,31 @@ main{
 		position: sticky;
 		top: 0rem;
 		z-index: 1;
+	}
+
+	p{
+		font-size: var(--text-size);
+		line-height: 1.6;
+		margin-block: var(--block);
+		margin-inline: var(--inline);
+
+		a{
+			text-decoration: var(--linkword-text-decoration);
+			font-weight: 500;
+			color: var(--accent-color);
+		}
+	}
+
+	blockquote{
+		font-weight: 500;
+		font-family: var(--display-font);
+		border-inline-start: 0.4rem solid var(--accent-color);
+		margin-inline: var(--inline);
+		margin-block: calc(var(--block)*3);
+
+		p{
+			font-size: var(--h2-size);
+		}
 	}
 
 	.display{
@@ -198,31 +220,6 @@ main{
 
 		span{
 			border-block-end: 0.3rem solid var(--accent-color);
-		}
-	}
-
-	p{
-		font-size: var(--text-size);
-		line-height: 1.6;
-		margin-block: var(--block);
-		margin-inline: var(--inline);
-
-		a{
-			text-decoration: var(--linkword-text-decoration);
-			font-weight: 500;
-			color: var(--accent-color);
-		}
-	}
-
-	blockquote{
-		font-weight: 500;
-		font-family: var(--display-font);
-		border-inline-start: 0.4rem solid var(--accent-color);
-		margin-inline: var(--inline);
-		margin-block: calc(var(--block)*3);
-
-		p{
-			font-size: var(--h2-size);
 		}
 	}
 }
@@ -322,6 +319,5 @@ footer{
 		--light-color: #0a0a0a;
 		--accent-color: dodgerblue;
 		--hover-color: #FFB134;
-		--on-accent-color: #f5f0e6;
 	}
 }
